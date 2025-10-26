@@ -1,0 +1,89 @@
+body {
+    background-color: rgb(190, 245, 227);
+    border-bottom: 2px solid black;
+}
+ul {
+    display:flex;
+    padding:20px 0px;
+    font-size:20px;
+    justify-content:center;
+    list-style-type: none;
+    margin:0px;
+    height:52px;
+    background-color: rgb(206, 195, 195);
+}
+li {
+    background-color: rgb(226, 63, 42);
+    margin: 0px 25px ;
+}
+a {
+    padding:15px 20px;
+    color:white;
+    text-decoration:none;
+    display:block;
+}
+a:hover {
+    background: pink;
+    color:black;
+}
+#div {
+    clear:both;
+    background:cyan;
+    border:3px dashed black;
+    font-family:"Lucida Console";
+    
+}
+img {
+    width:120px;
+    height:80px;
+    border:3px solid blue;
+    margin:-3px auto;
+}
+
+#div1 {
+font-size:18px;
+ margin:20px auto;
+ background:orange;
+ border:2px solid rgb(104, 17, 17);
+ outline-style: solid;
+ outline-offset: -7px;
+ outline-width: 2px;
+ padding:8px;
+ outline-color: rgb(124, 21, 21);
+}
+#div2 {
+    display:flex;
+    justify-content: space-between;
+}
+#div2>div {
+    height:200px;
+}
+#div2>div:nth-child(odd)
+{
+    width:30%;
+    border:2px solid rgb(104, 17, 17);
+    text-align:center;
+    line-height:200px;
+    box-sizing: border-box;
+    background:url('../image/image/background.jpeg');
+}
+#div2>div:nth-child(even)
+{
+    width:300px;
+    padding: 10px;
+    box-sizing:border-box;
+    background:rgb(168, 156, 156);
+    border:8px dashed rgb(214, 88, 109);
+}
+#div2>div:nth-child(odd)>span {
+    background:rgba(255, 255, 255, 0.6);
+    font-weight: bold;
+    border:1px solid black;
+}
+#div2>div>img {
+    width:120px;
+    height:100%;
+    border:none;
+    margin:0px;
+    float:left;
+}

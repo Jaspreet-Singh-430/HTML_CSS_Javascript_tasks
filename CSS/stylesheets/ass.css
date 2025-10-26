@@ -1,0 +1,53 @@
+body {
+    margin:0px;
+    padding:0px;
+}
+h1 {
+    color: rgb(0, 153, 255);
+    font-family: cursive;
+}
+p {
+    color:palevioletred;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1,h2,p,#red {
+    text-align:center;
+}
+#red {
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(185, 39, 39);
+}
+span {
+    font-family: cursive;
+}
+#para {
+    background: url("../image/pexels.jpeg");
+    background-origin: border-box;
+    height:300px;
+    margin: 0px auto 50px;
+    display:block;
+    width:820px;
+    border-width:10px;
+    border-color:red cyan green yellow;
+    border-style:inset inset dotted ridge;
+    box-sizing: border-box;
+    padding:80px 85px 70px 105px;
+}
+#para>img {
+    width:120px;
+    height:128px;
+    float:left;    
+}
+#para>div {
+    background:cyan;
+    float:right;
+    width:460px;
+    padding:10px 0px;
+}
+footer {
+    margin-top:35px;
+    height:57px;
+    background-color: black;
+} 

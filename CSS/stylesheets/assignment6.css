@@ -1,0 +1,298 @@
+* {
+    margin:0;
+}
+nav,footer,.car,header,#product,.plan,.main {
+    padding-left:100px;
+    padding-right:100px;
+}
+header {
+    background:black;
+    color:white;
+    overflow: auto;
+    line-height:48px;
+}
+.icos {
+    padding:15px 10px;
+    float:right;
+    border:1px solid gray;
+}
+nav {
+    padding-top:20px;
+    padding-bottom:20px;
+    color:rgb(233, 102, 27);
+    
+}
+h1,h3 {
+    color:white;
+    text-align:center;
+}
+h1 {
+    font-size:45px;
+}
+h3 {
+    font-family:'Times New Roman', Times, serif;
+    font-size:20px;
+}
+section#sec {
+background-image: url('../image/download.jpg');
+height:590px;
+background-size:cover;
+background-repeat: no-repeat;
+padding:239.5px 0px;
+box-sizing:border-box;
+}
+nav>.log {
+    font-size:45px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+nav>a {
+    text-transform:uppercase;
+    color:black;
+    text-decoration: none;
+    margin-left:20px;
+    float:right;
+    line-height:54px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+#special {
+    background-color: rgb(233, 102, 27);
+    color:white;
+    padding:0px 20px;
+}
+.main {
+    display:flex;
+    padding-top:20px;
+    padding-bottom:20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(63, 60, 60);
+    font-weight: bold;
+    font-size: 14px;
+}
+.main>div {
+    background-color: white;
+    padding:25px 10px;
+}
+.main div:nth-child(3)
+{
+  background-color: orange;
+  color:white;
+  text-align:center;
+}
+.main div:nth-child(odd)
+{
+  width:25%;
+}
+.main div:nth-child(even)
+{
+    width:50%;
+    border-left: 2px solid grey;
+}
+.adds {
+    background-color: rgb(235, 230, 230);
+    padding:35px 0px;
+}
+.adds>h1 {
+    color:orange;
+}
+.adds>p {
+    color:gray;
+    font-size: 14px;
+    text-align:center;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#product {
+    display:flex;
+    padding-top:4px;
+    justify-content: space-between;
+}
+#product>div {
+    border:1px solid grey;
+    background-color: white;
+    width:265px;
+    color:grey;
+    font-size:15px;
+}
+#product span {
+    color:orange;
+    font-size:20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#product article {
+    margin-bottom: 55px;
+    position:relative;
+    height:42px;
+}
+#product img {
+    display:block;
+}
+#product article b {
+    position:absolute;
+    top:30%;
+    left:28%;   
+}
+.categories {
+    background-color: white;
+}
+.items {
+    text-align:center;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.items>div {
+    margin-bottom:30px;
+}
+.items #span {
+    color:gray;
+    font-size: 16px;
+    font-weight: lighter;   
+}
+.plan {
+    background-image: url('../image/night.jpeg');
+    height:400px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    display:flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+    padding-top:110px;
+    padding-bottom: 110px;
+}
+.plan>div {
+    color:white;
+    width:43.5%;
+    padding: 25px 20px;
+    padding-right:40px;
+}
+.plan>div:nth-child(odd)
+{
+    background-color: rgb(255, 0, 119);
+}
+.plan>div:nth-child(even)
+{
+    background-color: rgb(187, 137, 45);
+}
+h2 {
+    font-size:30px;
+}
+.plan p {
+    text-align:justify;
+    margin-left:60px;
+}
+.clients {
+    background-color:rgb(245,240,240);
+    padding-left: 270px;
+    padding-right: 270px;
+    text-align: justify;
+
+}
+.clients h1 {
+    font-size: 40px;
+}
+.clients p {
+    color:black;
+    font-size:16px;
+}
+samp {
+    font-size: 22px;
+    display:block;
+    text-align:center;
+}
+table {
+
+    padding:25px;
+    background-color:black;
+}
+input,td {
+    height:30px;
+}
+#row>td:nth-child(even) {
+    background-color:orange; 
+    color:white;
+    text-align:center;
+    font-weight:bold;
+    font-size:25px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding:10px 0px;
+}
+.news {
+    background:white;
+    
+}
+.car {
+    display:flex;
+    justify-content: space-between;
+}
+.car>div {
+    width:47%;
+    border:1px solid black;
+}
+.car>div:nth-child(even)
+{
+    border: 3px solid rgb(225,200,200);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding:15px;
+}
+button {
+    border-style:solid;
+    background-color: white;
+    color:orange;
+    border-color:orange;
+    font-size:25px;
+    border-radius:5px;
+    margin:15px 0px;
+    padding:5px 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight:bold;
+}
+footer {
+ background-color: rgb(68, 68, 68);
+ display:flex;
+ justify-content: space-between;   
+ padding-bottom:35px;
+}
+footer>div {
+    width:25%;
+    margin-top:40px;
+}
+footer h3 {
+    text-align:left;
+}
+section>img {
+    width:47%;
+    margin-top:15px;
+}
+footer button {
+    background-color: black;
+    font-size:17px;
+    border:none;
+    color:white;
+    margin:5px 0px;
+}
+footer a {
+    text-decoration: none;
+    color:rgb(211, 216, 216);
+}
+#dummy {
+    margin-top:8px;
+}
+.last_footer {
+    background-color: black;
+    color:grey;
+    padding:25px 100px;
+    height:20px;
+    line-height:20px;
+}
+.last_footer>span {
+    float:left;
+}
+.last_footer>aside {
+    float:right;
+}
+.last_footer>aside>i {
+    padding: 0px 10px;
+    color:white;
+    border:none;
+}

@@ -1,0 +1,92 @@
+* {
+    margin:0px;
+    box-sizing: border-box;
+}
+#main {
+    height:50vw;
+    background-image: url("../image/corporate-01.jpg");
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.6);
+    background-blend-mode: darken;
+}
+header {
+    background:transparent;
+    height:70px;
+    box-sizing: border-box;
+    line-height: 70px;
+}
+header>div {
+    width:30%;
+}
+header>div:nth-child(odd)
+{
+    float:left;
+    margin-left:15%;
+}
+header>div:nth-child(even)
+{
+    float:right;
+    margin-right:6%;
+}
+header a {
+    color:white;
+    margin-left:2%;
+    text-decoration:none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:14px;
+}
+header a:first-child {
+    font-weight:bold;
+}
+button {
+    background:rgb(55, 55, 245);
+    color:white;
+    padding:10px;
+    border:none;
+}
+#pro button {
+    padding:10px 20px;
+    border-radius: 5px;
+}
+#online,#pro {
+    text-align:center;
+}
+#online {
+    color:rgb(55, 55, 245);
+    padding:50px 0px;
+    font-size:18px;
+}
+#pro {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:white;
+    font-size:50px;
+    font-weight:bolder;
+}
+#pro>section {
+    font-size:14px;
+    color:rgb(184, 176, 176);
+}
+.containment {
+    height:34vh;
+    margin-top:45px;
+    display:flex;
+    justify-content:center;
+}
+.containment>div {
+    padding:20px;
+    margin-right:2%;
+    width:20%;
+}
+.containment>div:nth-child(odd) {
+background-color: white;
+color:black;
+}
+.containment>div:nth-child(even) {
+    background-color: rgb(55, 55, 245);;
+    color:white;
+    }
+    .containment .bord{
+     width:30px;
+     border:1px solid black;
+    }

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>234011-Jaspreet Singh-Assignment08</title>
+    <style>
+    table {
+           border-collapse:collapse;
+           width:100%;
+          }
+    a     {
+            display:block;
+            font-weight: lighter;
+          }
+    td    {
+           vertical-align:top;
+           font-weight:bold;
+          }
+    img   {
+           margin-left:6px;
+          }
+    form  {
+            border:1px solid black;
+            padding-left:8px;
+            padding-bottom:8px;
+          }
+    h2    {
+            word-spacing:50px;
+           }
+    </style>
+  </head>
+  <body>
+    <table border>
+      <tr>
+        <th colspan=4>Assignment 8</th>
+      </tr>
+      <tr>
+        <td rowspan=3> Student</td>
+        <td> Name</td>
+        <td> Hashem</td>
+        <td rowspan=3><a href="https://www.google.com"> www.zu.edu.io</a>
+        <img src="./Images/mountain.jpg" style="height:150px; width:140px;">
+        </td>
+      </tr>
+      <tr style="height:40px;">
+        <td> Email</td>
+        <td><a href=""> Ha@zu.edu.io</a></td>
+      </tr>
+      <tr style="height:100px;">
+        <td> ID</td>
+        <td> 20201212</td>
+      </tr>
+      <tr>
+        <td> Courses</td>
+        <td colspan=3>
+          <ol>
+            <li>Programming Languages</li>
+            <ol>
+              <li>C#</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ol>
+            <li>Math</li>
+            <ul type="circle">
+             <li>Calculus</li>
+             <li>Linear Algebra</li>
+            </ul>
+          </ol>
+        </td>
+      </tr>
+    </table>
+    <form action="">
+      <h1>Create new e-mail</h1>
+      <p>This form is usedto create a new e-mail at zarqa university.</p>
+      <label>First Name: </label>
+      <input type="text"><br><br> 
+      <label>Last Name: </label>
+      <input type="text"><br><br>
+      <label>User Name: </label>
+      <input type="email" placeholder="name@zu.edu.io"> (name@domain.com)(<br><br>
+      <label>Password: </label>
+      <input type="password"> (you must enter password)<br><br>
+      <label>birthdate: </label>
+      <input type="text"> (yyyy-mm-dd)<br><br>
+      <label>mobile number: </label>
+      <input type="number" placeholder="(###)###-####" pattern="([0-9]{3})-[0-9]{3}-[0-9]{4}"> (###)###-####<br><br>
+      <label>sex: </label>
+      <select>
+        <option>male</option>
+        <option>female</option>
+      </select><br><br>
+      <input type="submit" value="submit">
+      <input type="reset" value="clear">
+    </form>
+  </body>
+</html>

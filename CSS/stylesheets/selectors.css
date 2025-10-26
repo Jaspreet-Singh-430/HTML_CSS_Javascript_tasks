@@ -1,0 +1,23 @@
+p{
+    color: red;
+    text-align: center;
+}
+#para1{
+    color: blue;
+    text-align: center;
+}
+.center{
+    color: green;
+    text-align: center;
+}
+p.center{
+    text-align: center;
+    color: purple;
+}
+p.large{
+    font-size: 300%;
+}
+h1, h2{
+    text-align: center;
+    color: #000;
+}

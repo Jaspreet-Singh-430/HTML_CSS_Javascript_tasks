@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaspreetSingh-Assignment-02</title>
+    <link rel="stylesheet" href="./styles/assignment2.css">
+</head>
+<body>
+    <nav>Library System</nav>
+    <div>
+        <table >
+            <tr>
+                <td>Firstname:</td>
+                <td><input type="text" name='fname' placeholder="Abc..." ><br>
+                <span class="def">first name should be 3 to 10 characters long</span>
+            </td>
+            </tr>
+            <tr>
+                <td>Lastname:</td>
+                <td><input type="text" name='lname' placeholder="Xyz..." >
+                <br><span class="def">last name should be 3 to 10 characters long</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" placeholder="abc@gmail.com" name="email"><br>
+                <span class="def">enter valid email</span>
+            </td>
+            </tr>
+            <tr>
+                <td>Phone Number:</td>
+                <td><input type="text" name='phone' placeholder="+91-00000-00000" ><br>
+                <span class="def">Format should be +91-00000-00000</span>
+                </td>
+            </tr>
+            <tr>
+                <td style="vertical-align:middle;">Address:</td>
+                <td><textarea name="address" id="" cols="30" rows="4" placeholder="Bilaspur(HP)" value=""></textarea><br>
+                <span class="def">Address should be 5 to 500 digits long and only have special characters</span>
+               </td>
+            </tr>
+            <tr>
+                <td>Course:</td>
+                <td><select name='course' >
+                    <option value="10th">10th</option>
+                    <option value="12th" selected>12th</option>
+                    <option value="graduation">graduation</option>
+                    <option value="post-graduation">post-graduation</option>
+                </select></td>
+                </tr>
+                <tr>
+                    <td>Subjects:</td>
+                    <td>
+                        <input type="checkbox" name="sub" value="Hindi"> Hindi
+                        <input type="checkbox" name="sub" value="English"> English
+                        <input type="checkbox" name="sub" value="SST"> SST
+                        <input type="checkbox" name="sub" value="Science"> Science
+                        <input type="checkbox" name="sub" value="Maths"> Maths
+                        <br><span class="def">Select atleast two subjects</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Time Period</td>
+                    <td><select name="" id="" required>
+                        <option value="1 day">1 day</option>
+                        <option value="2 days">2 days</option>
+                        <option value="3 days">3 days</option>
+                    </select></td>
+                </tr>
+               <tr>
+                <td>Submission Date:</td>
+                <td><input type="text" name="date" id="" placeholder="dd-mm-yyyy"><br>
+                <span class="def">Format of date should be dd-mm-yyyy</span>
+                </td>
+               </tr>
+               <tr>
+                <td></td>
+                <td><input type="button" value="submit" onclick=submit()></td>
+               </tr>
+        </table>
+    </div>
+    <div>
+        <table border id="tab">
+            <tr>
+                <td>Submitted Information</td>
+            </tr>
+            <tr>
+                <td>Firstname: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Lastname: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Email: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Phone Number: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Address: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Course: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Selected Subjects: <span class="abc"></span></td>
+            </tr>
+            <tr>
+                <td>Submission Date: <span class="abc"></span></td>
+            </tr>
+        </table>
+    </div>
+    <script src="./scripts/assignment2.js"></script>
+</body>
+</html>

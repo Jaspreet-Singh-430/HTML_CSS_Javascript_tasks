@@ -1,0 +1,15 @@
+div#wrapper {
+    height:470px;
+    margin:auto;
+}
+#wrapper>div {
+    border:2px solid gold;
+    color:white;
+    padding:10px;
+}
+div#wrapper>div:nth-child(even) {
+    background-color:red;
+}
+div#wrapper>div:nth-child(odd) {
+    background-color:blue;
+}

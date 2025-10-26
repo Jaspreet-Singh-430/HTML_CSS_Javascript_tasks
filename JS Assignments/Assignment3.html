@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table {
+      border-collapse: collapse;
+    }
+    th:nth-last-child(3)~th
+    {
+      border:none;
+      background-color:white;
+    }
+    table>tr {
+      background: pink;    
+      }
+    table>thead>tr {
+      background:rgb(191, 191, 243)
+    }
+    .show {
+      display:none;
+    }
+    td,th {
+      border:1px solid black;
+    }
+    td>button {
+      width:100%;
+      cursor:pointer;
+    }
+    form {
+      background-color: rgb(223, 147, 61);
+      padding:20px;
+    }
+    section {
+      display:flex;
+      margin-top:70px;
+      justify-content: center;
+    }
+    button:not(td>button) {
+      background-color: rgb(61, 201, 48);
+      padding: 10px;
+    }
+    #error1,#error2,#error3 {
+      display:none;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+  <div style="text-align:center;margin-top:15px;">
+    <b>Filter Records : </b>
+      <input type="date" name="datefilter" id="datefilter">
+      <input type="button" value="Filter" onclick="Filter()"></button>
+      <input type="button" value=" Remove Filter" id="remove_filter"></button>
+  </div>
+  <section style="margin-top:15px;">
+    <form>
+      <label for="">Name : &nbsp;&nbsp;</label>
+      <input type="text" name="name"><span id="error1">*Please enter valid name</span><br><br>
+      <label for="">Contact : </label>
+      <input type="number" name="contact"><span id="error2">*Please enter valid contact number</span><br><br>
+      <label for="">Email : &nbsp;&nbsp;</label>
+      <input type="text" name="email"><span id="error3">*Please enter valid email</span><br><br>
+      <label for="">Date of Completion: </label>
+      <input type="datetime-local" name="date" id=""><br><br>
+      <span style="text-align:center;display:block;"><button type="button" onclick="sub()">Save</button></span>
+      </form>  
+  </section>
+  <br><br>
+  <table align="center">
+    <thead>
+        <th>Id</th>
+      <th>Firstname</th>
+      <th>Contact</th>
+      <th>Email</th>
+      <th>Scheduled Date</th>
+      <th>Status</th>
+      <th></th>
+      <th></th>
+    </thead>
+   </table>    
+  <script src="./script2.js">
+ </script>
+</body>
+</html>

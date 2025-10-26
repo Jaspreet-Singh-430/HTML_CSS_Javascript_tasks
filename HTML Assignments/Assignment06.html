@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>234011-Jaspreet Singh-Assignment06</title>
+  </head>
+  <body>
+    <h3>Student Registration Form</h3>
+    <fieldset>
+      <legend>Enter your details</legend>
+      <form action="action_page.php" method="post">
+      <br>
+      <label for="fname">First name: </label>
+      <input type="text" name="fname" id="fname" placeholder="Enter first name"><br><br>
+      <label for="lname">Last name: </label>
+      <input type="text" name="lname" id="lname" placeholder="Enter last name"><br><br>
+      <label for="eml">Email: </label>
+      <input type="email" name="email" id="eml" placeholder="abc@gmail.com" size=40><br><br>
+      <label for="dob">Date of Birth: </label>
+      <input type="date" name="date" id="dob"><br><br>
+      <label for="cont">Contact Number: </label>
+      <input type="tel" name="cont" id="cont" placeholder="1234567890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br><br>
+      <label for="wgt">Student Weight: </label>
+      <input type="number" name="weight" id="wgt" min=30 max=100 step=3><br><br>
+      <label>Gender: </label>
+      <input type="radio" name="gen" id="ml"><label for="ml">Male</label>
+      <input type="radio" name="gen" id="fml"><label for="fml">Female</label>
+      <input type="radio" name="gen" id="oth"><label for="oth">Others</label>
+      <br><br>
+      <label for="col">Favourite Color: </label>
+      <input type="color" name="col" id="col"><br><br>
+      <label>Hobbies: </label><br>
+      <input type="checkbox" name="hob" id="hob" checked><label for="hob">Male</label><br>
+      <input type="checkbox" name="hob" id="hob"><label for="hob">Female</label><br>
+      <input type="checkbox" name="hob" id="hob"><label for="hob">Others</label><br>
+      <br>
+      <label for="pin">Pincode: </label>
+      <input type=number id="pin" name="pincode" placeholder="Enter pincode"><br><br>
+      <label>Upload resume: </label>
+      <input type="file" name="resume"><br><br>
+      <label>Upload your skill's certificates: </label>
+      <input type="file" name="skill" multiple><br><br>
+      <input type="submit" value="Submit data">
+      <input type="submit" value="Submit without Validate" formnovalidate="formnovalidate">
+      <input type="reset" value="Reset data">
+      </form>
+    </fieldset>
+  </body>
+</html>

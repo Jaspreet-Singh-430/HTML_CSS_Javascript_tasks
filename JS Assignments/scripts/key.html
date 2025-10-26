@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width:200px;
+            height:200px;
+            background:red;
+        }
+    </style>
+</head>
+<body>
+    <div id="div"></div>
+    <script>
+        target=document.getElementById('div')
+        let up=0
+        let left=0
+        elem=document.querySelector('body').addEventListener('keydown',function(event)
+    {
+        k=event.key
+        switch(k)
+        {
+            case 'ArrowLeft':
+                left=left-5;
+                break;
+                case 'ArrowRight':
+                left=left+5;
+                break;
+                case 'ArrowUp':
+                up=up-5;
+                console.log(up);
+                break;
+                case 'ArrowDown':
+                up=up+5;
+                console.log(up);
+                break;
+        }
+        target.style.marginLeft=left+'px'
+        target.style.marginTop=up+'px'
+    })
+    </script>
+</body>
+</html>

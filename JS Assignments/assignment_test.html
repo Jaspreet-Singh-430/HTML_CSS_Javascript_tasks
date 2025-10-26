@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main {
+            padding:20px;
+            background-color: rgb(251, 251, 251);
+            margin-inline:10%; 
+            text-align:center;
+            border-radius:5px;
+            border-bottom: 2px solid rgb(229, 230, 221);
+        }
+        input[type='button'] {
+            background-color: rgb(28, 172, 28);
+            color:white;
+            border:none;
+            border-radius:5px;
+            padding:10px 15px;
+        }
+        input[type='text'],input[type='number']
+        {
+            height:30px;
+        }
+        table {
+            width:100%;
+            border-collapse: collapse;   
+        }
+        tr:not(thead>tr,tfoot>tr) {
+            background-color: white;
+            border-block:1px solid rgb(209, 206, 206);
+        }
+        th,td {
+            text-align: left;
+            padding:10px 7px;
+        }
+        span {
+            font-weight: lighter;
+        } 
+        a {
+            color:red;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+    <h1>Cart Items</h1>
+    <input type="text" id='exp' placeholder="Expense Name">
+    <input type="number" id='amt' placeholder="amount">
+    <input type="button" value="Add Item" onclick="fun()">
+    <div style="border-radius:5px;margin-top:20px;border:1px solid rgb(209, 206, 206);box-shadow:0px 3px 8px rgb(204, 201, 201);">
+        <table id="table">
+            <thead>
+            <th>Expense Name</th>
+            <th>Amount</th>
+            <th>Action</th>
+            </thead>
+            <tfoot>
+                <th></th>
+                <th></th>
+                <th style="text-align:right;">Total: <span id="span">0.00</span></th>
+            </tfoot>
+        </table>
+    </div>
+    </div>
+    <script src="./testScript.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///D:/234011_Jaspreet%20Singh/Web%20Development/Chess.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+      <title>Chess</title>
+      <style>
+        button {
+                 background:blue;
+                 color:white;
+                 padding:10px;
+                 border-radius:10px;
+                 border:none;
+                 margin-left:48%;
+                 cursor:pointer;
+                 margin-bottom:10px;
+               }
+    ul,ul~div  {
+                border:1px solid black;
+                height:500px;
+                padding:0px;
+                background:white;
+               }
+     ul        {
+                float:left;
+                margin-top:0px;
+                width:100px;
+                border-left:none;
+               }
+     ul~div    {
+                 float:right;
+                 width:450px;
+                 background:rgb(162,244,11);
+               }
+        li     {
+                 list-style-type:none;
+                 padding:7px;
+               }
+        li:hover {
+                   background:blue;
+                   color:white;
+                   cursor:pointer;
+                 }
+        div>div>div:hover {
+        background:red;
+        color:white;
+        width:25px;
+        cursor:pointer;
+        }
+	div>div>div:hover {
+        position:absolute;
+        height:22px;
+        top:0px;
+        right:0px;
+        line-height:25px;
+        text-align:center;
+        }
+      </style>
+    </head>
+    <body>
+      <button onclick="appear()">Click here</button>
+      <div id="main" style="border:1px solid black; width:750px; height:538px; background:rgb(242,227,227); box-sizing:border-box;">
+          <div style="height:25px; background:rgb(211,200,192); color:black; box-sizing:border-box; padding:3px; border:2px solid black; position:relative; font-weight:bold;">Chess Menu
+            <div style="float:right;" onclick="disappear()">X</div>
+          </div>
+          <div style="padding: 5px 0px 0px 8px;">Piece type</div>
+          <ul>
+            <li onclick="show(0)" style="background-color: white; color: black;">About</li>
+            <li onclick="show(1)" style="background-color: white; color: black;">King</li>
+            <li onclick="show(2)" style="background-color: white; color: black;">Queen</li>
+            <li onclick="show(3)" style="background-color: white; color: black;">Rook</li>
+            <li onclick="show(4)" style="background-color: white; color: black;">Bishop</li>
+            <li onclick="show(5)" style="background-color: white; color: black;">Knight</li>
+            <li onclick="show(6)" style="background-color: blue; color: white;">Pawn</li>
+          </ul>
+         <div class="c" style="display: none; border-right:none;">
+          <h1 style="float:left; padding:0px 10px;">About</h1>   
+          <p style="clear:both; padding:8px;">Chess is a battle of wits between two competitors for the purpose 
+          of sharping mental and cognitive skills.Many people play chess for enjoyment,to enhance and develop tricks
+          to beat each other.This game is widely played across the world,in this game the player must learn how to
+          move chess pieces on the board during play,each piece has its own abilities,weaknesses and movement patterns
+          which these pieces are constrained to create a valid move.  
+          </p><p style="padding:2px 8px;">The standard chess board consists of 8x8 grid of squares of alternate colors i.e. light and dark
+          squares. The board is set that each competitor faces a light corner square in one's right side.
+          Conventionally,white player is first to make a move.</p> 
+         </div>
+         <div class="c" style="display:none; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">King</h1>
+          <img src="./Chess_files/King.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">The king is the tallest and most important piece in the game. It can move only one
+          square either horizontally,verticaly or diagonally.The king is not allowed to move to those
+          squares where it is given check by opponent pieces.It must avoid being trapped in a situation in
+          which it has left with no safe squares i.e. referred to as checkmate.</p> 
+         </div>
+         <div class="c" style="display:none; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">Queen</h1>
+          <img src="./Chess_files/Queen.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">The Queen is the strongest attacking piece that covers the majority of squares than the others. It can move any number of
+          squares as far as possible, either horizontally,verticaly or diagonally.At the beginning queens(one of each player) are placed on the squares matching to their colours
+          respectively.Queen can contain moves of the rest of pieces except knight.
+          </p> 
+         </div>
+         <div class="c" style="display:none; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">Rook</h1>
+          <img src="./Chess_files/Rook.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">The Rook shaped like tower of a fort, is the second powerful attacking piece that can move squares as much as possible either horizontally or vertically but not diagonally.
+          Initially, both rooks are places on the corners of the board.Rook is used in castling for its King's safety unless both king and rook have moved from their initial places.          
+          </p> 
+         </div>
+         <div class="c" style="display:none; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">Bishop</h1>
+          <img src="./Chess_files/Bishop.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">The Bishop is he third tallest piece,moderately strong piece as it can move only in one direction i.e. diagonally as far as possible.One intereting thing to note that a light squared bishop at the beginning of game always moves to the same colored squares; this fact is also true for
+	  dark squared bishop.Two bishops together can do best teamwork to overpower opponent's moves.
+          </p> 
+         </div>
+	 <div class="c" style="display:none; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">Knight</h1>
+          <img src="./Chess_files/Knight2.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">The Knight figuring a horse,is the only piece that can jump over other pieces. Knights move on the board only in the pattern of squares forming L. These are important pieces to fork(threatening multiple opponent pieces) opponent pieces.
+          </p> 
+         </div>
+         <div class="c" style="display: block; border-right:none">
+          <h1 style="float:left; padding:0px 10px;">Pawn</h1>
+          <img src="./HTML Assignments/Images/Pawn.jpeg" style="float:right; width:100px; height:100px;">   
+          <p style="clear:both; padding:8px; ">Pawns are the shortest 16 pieces(8 are light and 8 are dark).Pawns are the only pieces that move a square and capture opponent piece differently, these can move either square vertically or two squares vertically(only at their first move) but not backwards; captures one square diagonally only in forward direction.   
+          </p> 
+          <p style="padding:8px;">Pawn promotion makes the pawns more valuable; it states when a pawn reaches the other side of the board, it can be promoted or exchanged to to any other piece except king,players generally prefer queen for pawn promotion.</p>
+          <p style="padding:8px;">En passant is another feature of pawns, when a pawn moves two squares in its first move reaches to the square adjacent to that of opponent pawn in the same rank.Then, the opponent pawn gains ability to capture it and thus moving to the square ahead of that captured pawn.Note this special capturing tactic can only be performed immediately it happens.</p>
+         </div>
+      </div>
+    <script>
+     var k,i;
+     function show(k)
+     {
+       for(i=0;i<=6;i++)
+       {
+       if(i==k)
+       {
+         document.getElementsByTagName("li")[i].style.backgroundColor="blue";
+         document.getElementsByTagName("li")[i].style.color="white";
+         document.getElementsByClassName("c")[i].style.display="block";
+       }
+       else
+       {
+         document.getElementsByTagName("li")[i].style.backgroundColor="white";
+         document.getElementsByTagName("li")[i].style.color="black";
+         document.getElementsByClassName("c")[i].style.display="none";
+       }
+      }   	
+     }
+     function appear()
+     {
+      document.getElementById("main").style.display="inline-block";
+     }
+     function disappear()
+     {
+       document.getElementById("main").style.display="none";
+     }
+    </script>
+    
+  </body></html>
